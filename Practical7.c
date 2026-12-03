@@ -13,3 +13,5 @@ printf("The number b=%d is the largest",b);
 else{
     printf("The number c=%d is the largest",c);
 }
+return 0;
+}
